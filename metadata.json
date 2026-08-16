@@ -1,0 +1,10 @@
+{
+  "name": "Remix BookingsPlace AI Assistant using supabase with better UI",
+  "description": "BookingsPlace Customer Service and Upselling Assistant widget (\u0027Signal / سيجنال\u0027) powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
